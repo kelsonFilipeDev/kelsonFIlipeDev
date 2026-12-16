@@ -19,15 +19,13 @@ wanting    feedback from teams that have a login to protect
 
 <br/>
 
-<!--
 ## `$ git shortlog --me`
 
 <div align="center">
-  <img src="https://YOUR-DOMAIN.vercel.app/api?username=kelsonFilipeDev&show_icons=true&include_all_commits=true&count_private=true&custom_title=GITHUB%20STATS&bg_color=0a0a0a&border_color=440000&title_color=cc0000&icon_color=cc0000&text_color=e0e0e0&ring_color=cc0000&cache_seconds=1800" alt="GitHub stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=kelsonFilipeDev&show_icons=true&include_all_commits=true&count_private=true&custom_title=GITHUB%20STATS&bg_color=0a0a0a&border_color=440000&title_color=cc0000&icon_color=cc0000&text_color=e0e0e0&ring_color=cc0000&cache_seconds=1800" alt="GitHub stats" />
 </div>
 
 <br/>
--->
 
 ## `$ ls ~/stack`
 
