@@ -1,48 +1,59 @@
-## Olá, sou Kelson Filipe!
-Tenho 19 anos e sou desenvolvedor Full Stack com foco em arquitetura de sistemas e construção de soluções escaláveis.  
-Aqui você vai encontrar projetos práticos, sistemas reais e ideias transformadas em software.
-
 <div align="center">
-  <a href="https://github.com/kelsonFilipeDev">
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kelsonFilipeDev&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=1800" />
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kelsonFilipeDev&layout=compact&langs_count=7&theme=dark&cache_seconds=1800" />
-  </a>
+
+<img src="./assets/header.svg" alt="Kelson Filipe, founder of WW Software Defender, Luanda, Angola" width="100%" />
+
 </div>
 
+<br/>
+
+## `$ cat now.txt`
+
+```text
+building   WW Software Defender, rule-based fraud & abuse risk scoring
+studying   Computer Engineering at ISPTEC
+learning   Linux: dev environments, sysadmin, workflow optimization
+wanting    feedback from teams that have a login to protect
+```
+
+[wwsoftwaredefender.com](https://wwsoftwaredefender.com) · public beta · free plan, no card
+
+<br/>
+
+## `$ git shortlog --me`
+
 <div align="center">
-  <h3>Tech Stack</h3>
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="45" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="45" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" width="45" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" />
-  
-  <br><br> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  
+
+<a href="https://github.com/kelsonFilipeDev">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=kelsonFilipeDev&show_icons=true&include_all_commits=true&count_private=true&custom_title=GITHUB%20STATS&bg_color=0a0a0a&border_color=440000&title_color=cc0000&icon_color=cc0000&text_color=e0e0e0&ring_color=cc0000&cache_seconds=1800" alt="GitHub stats" />
+</a>
+
 </div>
 
-## Em que estou a trabalhar
-Atualmente estou a desenvolver o **WW Software Defender**, um motor de decisão de segurança que analisa comportamentos em tempo real, calcula risco e toma decisões defensivas automáticas e auditáveis.
+<br/>
 
-## O que estou a estudar
-Atualmente estou a aprofundar-me em Linux, com foco em:
-- Controlo eficiente de ambientes de desenvolvimento
-- Administração de sistemas
-- Otimização de workflows de desenvolvimento
+## `$ ls ~/stack`
 
-### Procuro colaborar em projetos de sistemas escaláveis, segurança e backend  
-### Procuro ajuda em decisões de arquitetura e escalabilidade em sistemas reais  
-### Pergunte-me sobre desenvolvimento backend, arquitetura de software ou resolução de problemas  
-### Como me contactar: links disponíveis na minha biografia  
-### Pronomes: ele/dele  
+<img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&logo=typescript&logoColor=cc0000" alt="TypeScript" />
+<img src="https://img.shields.io/badge/NestJS-0a0a0a?style=for-the-badge&logo=nestjs&logoColor=cc0000" alt="NestJS" />
+<img src="https://img.shields.io/badge/Next.js-0a0a0a?style=for-the-badge&logo=nextdotjs&logoColor=cc0000" alt="Next.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=for-the-badge&logo=postgresql&logoColor=cc0000" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-0a0a0a?style=for-the-badge&logo=redis&logoColor=cc0000" alt="Redis" />
+<img src="https://img.shields.io/badge/Docker-0a0a0a?style=for-the-badge&logo=docker&logoColor=cc0000" alt="Docker" />
 
-## Curiosidade
-Há três anos, antes de começar a estudar programação, nem sabia que isto existia.  
-Não sabia criar um email e nunca tinha usado ferramentas como editores de texto.
+Earlier projects: Laravel, Vue.js, JavaScript, Tailwind CSS.
+
+<br/>
+
+## `$ git log --first`
+
+Three years ago I didn't know programming existed. I had never created an email address and had never opened a text editor.
+
+Today I run a public beta of my own API.
+
+<br/>
+
+## `$ contact --open`
+
+<a href="mailto:kelsonfilipe@wwsoftwaredefender.com"><img src="https://img.shields.io/badge/EMAIL-kelsonfilipe@wwsoftwaredefender.com-cc0000?style=for-the-badge&labelColor=0a0a0a" alt="Email" /></a>
+<a href="https://x.com/kelsonfilipe"><img src="https://img.shields.io/badge/X-@kelsonfilipe-cc0000?style=for-the-badge&labelColor=0a0a0a" alt="X" /></a>
+<a href="https://www.linkedin.com/in/kelsonfilipe"><img src="https://img.shields.io/badge/LINKEDIN-kelsonfilipe-cc0000?style=for-the-badge&labelColor=0a0a0a" alt="LinkedIn" /></a>
